@@ -1,9 +1,19 @@
 {
-  "lastUpdate": "2026-11-30T10:58:46.379Z",
+  "lastUpdate": "2026-11-30T23:58:11.627Z",
   "source": "JMA list.json",
-  "totalInList": 330,
-  "totalUsable": 274,
+  "totalInList": 333,
+  "totalUsable": 275,
   "events": [
+    {
+      "id": "20261201060504_20261201055948_VXSE5k_1.json",
+      "time": "2026-12-01T05:59:00+09:00",
+      "region": "熊本県天草・芦北地方",
+      "regionEn": "Amakusa and Ashikita Region,  Kumamoto Prefecture",
+      "magnitude": "3.4",
+      "maxIntensity": "3",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261201060504_20261201055948_VXSE5k_1.json"
+    },
     {
       "id": "20261130191419_20261130191054_VXSE5k_1.json",
       "time": "2026-11-30T19:10:00+09:00",
@@ -293,16 +303,6 @@
       "maxIntensity": "1",
       "title": "震源・震度情報",
       "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261126141141_20261126140846_VXSE5k_1.json"
-    },
-    {
-      "id": "20261126090025_20261126085642_VXSE5k_1.json",
-      "time": "2026-11-26T08:56:00+09:00",
-      "region": "熊本県天草・芦北地方",
-      "regionEn": "Amakusa and Ashikita Region,  Kumamoto Prefecture",
-      "magnitude": "2.8",
-      "maxIntensity": "2",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261126090025_20261126085642_VXSE5k_1.json"
     }
   ]
 }
