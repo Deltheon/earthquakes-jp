@@ -1,9 +1,29 @@
 {
-  "lastUpdate": "2026-11-30T23:58:11.627Z",
+  "lastUpdate": "2026-12-01T15:15:16.922Z",
   "source": "JMA list.json",
-  "totalInList": 333,
-  "totalUsable": 275,
+  "totalInList": 327,
+  "totalUsable": 271,
   "events": [
+    {
+      "id": "20261201215610_20261201215303_VXSE5k_1.json",
+      "time": "2026-12-01T21:53:00+09:00",
+      "region": "北海道東方沖",
+      "regionEn": "Off the east Coast of Hokkaido",
+      "magnitude": "4.3",
+      "maxIntensity": "1",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261201215610_20261201215303_VXSE5k_1.json"
+    },
+    {
+      "id": "20261201085710_20261201085255_VXSE5k_1.json",
+      "time": "2026-12-01T08:52:00+09:00",
+      "region": "五島列島近海",
+      "regionEn": "Adjacent Sea of Goto Islands",
+      "magnitude": "2.1",
+      "maxIntensity": "1",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261201085710_20261201085255_VXSE5k_1.json"
+    },
     {
       "id": "20261201060504_20261201055948_VXSE5k_1.json",
       "time": "2026-12-01T05:59:00+09:00",
@@ -283,26 +303,6 @@
       "maxIntensity": "1",
       "title": "震源・震度情報",
       "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261126193342_20261126193102_VXSE5k_1.json"
-    },
-    {
-      "id": "20261126184440_20261126184204_VXSE5k_1.json",
-      "time": "2026-11-26T18:42:00+09:00",
-      "region": "鹿児島県薩摩地方",
-      "regionEn": "Satsuma Region, Kagoshima Prefecture",
-      "magnitude": "2.7",
-      "maxIntensity": "1",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261126184440_20261126184204_VXSE5k_1.json"
-    },
-    {
-      "id": "20261126141141_20261126140846_VXSE5k_1.json",
-      "time": "2026-11-26T14:08:00+09:00",
-      "region": "茨城県南部",
-      "regionEn": "Southern Ibaraki Prefecture",
-      "magnitude": "3.2",
-      "maxIntensity": "1",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261126141141_20261126140846_VXSE5k_1.json"
     }
   ]
 }
