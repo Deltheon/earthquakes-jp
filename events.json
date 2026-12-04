@@ -1,9 +1,39 @@
 {
-  "lastUpdate": "2026-12-04T08:54:24.984Z",
+  "lastUpdate": "2026-12-04T17:41:20.727Z",
   "source": "JMA list.json",
-  "totalInList": 325,
-  "totalUsable": 269,
+  "totalInList": 328,
+  "totalUsable": 272,
   "events": [
+    {
+      "id": "20261205012850_20261205012544_VXSE5k_1.json",
+      "time": "2026-12-05T01:25:00+09:00",
+      "region": "茨城県北部",
+      "regionEn": "Northern Ibaraki Prefecture",
+      "magnitude": "3.7",
+      "maxIntensity": "2",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261205012850_20261205012544_VXSE5k_1.json"
+    },
+    {
+      "id": "20261204223136_20261204222840_VXSE5k_1.json",
+      "time": "2026-12-04T22:28:00+09:00",
+      "region": "熊本県熊本地方",
+      "regionEn": "Kumamoto Region, Kumamoto Prefecture",
+      "magnitude": "2.8",
+      "maxIntensity": "1",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261204223136_20261204222840_VXSE5k_1.json"
+    },
+    {
+      "id": "20261204183527_20261204183242_VXSE5k_1.json",
+      "time": "2026-12-04T18:32:00+09:00",
+      "region": "福島県沖",
+      "regionEn": "Off the Coast of Fukushima Prefecture",
+      "magnitude": "4.0",
+      "maxIntensity": "1",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261204183527_20261204183242_VXSE5k_1.json"
+    },
     {
       "id": "20261204145944_20261204145700_VXSE5k_1.json",
       "time": "2026-12-04T14:57:00+09:00",
@@ -273,36 +303,6 @@
       "maxIntensity": "1",
       "title": "震源・震度情報",
       "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261128161707_20261128161419_VXSE5k_1.json"
-    },
-    {
-      "id": "20261128115958_20261128115713_VXSE5k_1.json",
-      "time": "2026-11-28T11:57:00+09:00",
-      "region": "熊本県天草・芦北地方",
-      "regionEn": "Amakusa and Ashikita Region,  Kumamoto Prefecture",
-      "magnitude": "2.4",
-      "maxIntensity": "1",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261128115958_20261128115713_VXSE5k_1.json"
-    },
-    {
-      "id": "20261128095738_20261128095450_VXSE5k_1.json",
-      "time": "2026-11-28T09:54:00+09:00",
-      "region": "高知県西部",
-      "regionEn": "Western Kochi Prefecture",
-      "magnitude": "3.2",
-      "maxIntensity": "1",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261128095738_20261128095450_VXSE5k_1.json"
-    },
-    {
-      "id": "20261128043444_20261128043207_VXSE5k_1.json",
-      "time": "2026-11-28T04:32:00+09:00",
-      "region": "根室地方南部",
-      "regionEn": "Southern Nemuro Region, Hokkaido",
-      "magnitude": "3.1",
-      "maxIntensity": "1",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261128043444_20261128043207_VXSE5k_1.json"
     }
   ]
 }
