@@ -1,9 +1,39 @@
 {
-  "lastUpdate": "2026-12-06T15:10:25.487Z",
+  "lastUpdate": "2026-12-06T22:25:49.872Z",
   "source": "JMA list.json",
   "totalInList": 325,
   "totalUsable": 271,
   "events": [
+    {
+      "id": "20261207043730_20261207043432_VXSE5k_1.json",
+      "time": "2026-12-07T04:34:00+09:00",
+      "region": "熊本県熊本地方",
+      "regionEn": "Kumamoto Region, Kumamoto Prefecture",
+      "magnitude": "2.4",
+      "maxIntensity": "1",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261207043730_20261207043432_VXSE5k_1.json"
+    },
+    {
+      "id": "20261207035040_20261207034805_VXSE5k_1.json",
+      "time": "2026-12-07T03:48:00+09:00",
+      "region": "熊本県天草・芦北地方",
+      "regionEn": "Amakusa and Ashikita Region,  Kumamoto Prefecture",
+      "magnitude": "2.8",
+      "maxIntensity": "1",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261207035040_20261207034805_VXSE5k_1.json"
+    },
+    {
+      "id": "20261207014102_20261207013752_VXSE5k_1.json",
+      "time": "2026-12-07T01:37:00+09:00",
+      "region": "長野県南部",
+      "regionEn": "Southern Nagano Prefecture",
+      "magnitude": "3.2",
+      "maxIntensity": "2",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261207014102_20261207013752_VXSE5k_1.json"
+    },
     {
       "id": "20261206230610_20261206230334_VXSE5k_1.json",
       "time": "2026-12-06T23:03:00+09:00",
@@ -273,36 +303,6 @@
       "maxIntensity": "1",
       "title": "震源・震度情報",
       "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261130033118_20261130032807_VXSE5k_1.json"
-    },
-    {
-      "id": "20261129215401_20261129215007_VXSE5k_1.json",
-      "time": "2026-11-29T21:50:00+09:00",
-      "region": "天草灘",
-      "regionEn": "Amakusanada Sea",
-      "magnitude": "3.8",
-      "maxIntensity": "3",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261129215401_20261129215007_VXSE5k_1.json"
-    },
-    {
-      "id": "20261129181354_20261129181054_VXSE5k_1.json",
-      "time": "2026-11-29T18:10:00+09:00",
-      "region": "紀伊水道",
-      "regionEn": "Kiisuido Strait",
-      "magnitude": "3.4",
-      "maxIntensity": "2",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261129181354_20261129181054_VXSE5k_1.json"
-    },
-    {
-      "id": "20261129175518_20261129175203_VXSE5k_1.json",
-      "time": "2026-11-29T17:52:00+09:00",
-      "region": "熊本県天草・芦北地方",
-      "regionEn": "Amakusa and Ashikita Region,  Kumamoto Prefecture",
-      "magnitude": "2.7",
-      "maxIntensity": "2",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261129175518_20261129175203_VXSE5k_1.json"
     }
   ]
 }
