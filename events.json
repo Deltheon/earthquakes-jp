@@ -1,9 +1,39 @@
 {
-  "lastUpdate": "2026-12-05T23:47:16.280Z",
+  "lastUpdate": "2026-12-06T05:40:29.498Z",
   "source": "JMA list.json",
-  "totalInList": 326,
-  "totalUsable": 270,
+  "totalInList": 328,
+  "totalUsable": 272,
   "events": [
+    {
+      "id": "20261206111857_20261206111617_VXSE5k_1.json",
+      "time": "2026-12-06T11:16:00+09:00",
+      "region": "大阪府南部",
+      "regionEn": "Southern Osaka Prefecture",
+      "magnitude": "3.0",
+      "maxIntensity": "1",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261206111857_20261206111617_VXSE5k_1.json"
+    },
+    {
+      "id": "20261206093432_20261206093141_VXSE5k_1.json",
+      "time": "2026-12-06T09:31:00+09:00",
+      "region": "熊本県熊本地方",
+      "regionEn": "Kumamoto Region, Kumamoto Prefecture",
+      "magnitude": "3.1",
+      "maxIntensity": "2",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261206093432_20261206093141_VXSE5k_1.json"
+    },
+    {
+      "id": "20261206093226_20261206092938_VXSE5k_1.json",
+      "time": "2026-12-06T09:29:00+09:00",
+      "region": "熊本県天草・芦北地方",
+      "regionEn": "Amakusa and Ashikita Region,  Kumamoto Prefecture",
+      "magnitude": "2.1",
+      "maxIntensity": "1",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261206093226_20261206092938_VXSE5k_1.json"
+    },
     {
       "id": "20261206081128_20261206080817_VXSE5k_1.json",
       "time": "2026-12-06T08:08:00+09:00",
@@ -273,36 +303,6 @@
       "maxIntensity": "3",
       "title": "震源・震度情報",
       "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261129132139_20261129131721_VXSE5k_1.json"
-    },
-    {
-      "id": "20261129081727_20261129081449_VXSE5k_1.json",
-      "time": "2026-11-29T08:14:00+09:00",
-      "region": "茨城県沖",
-      "regionEn": "Off the Coast of Ibaraki Prefecture",
-      "magnitude": "3.4",
-      "maxIntensity": "1",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261129081727_20261129081449_VXSE5k_1.json"
-    },
-    {
-      "id": "20261129074935_20261129074647_VXSE5k_1.json",
-      "time": "2026-11-29T07:46:00+09:00",
-      "region": "岩手県沖",
-      "regionEn": "Off the Coast of Iwate Prefecture",
-      "magnitude": "3.9",
-      "maxIntensity": "2",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261129074935_20261129074647_VXSE5k_1.json"
-    },
-    {
-      "id": "20261128223435_20261128221813_VXSE5k_1.json",
-      "time": "2026-11-28T22:15:00+09:00",
-      "region": "カムチャツカ半島付近",
-      "regionEn": "Adjacent Kamchatka Peninsula",
-      "magnitude": "6.8",
-      "maxIntensity": "1",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261128223435_20261128221813_VXSE5k_1.json"
     }
   ]
 }
