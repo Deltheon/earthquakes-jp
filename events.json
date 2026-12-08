@@ -1,9 +1,19 @@
 {
-  "lastUpdate": "2026-12-08T03:58:01.060Z",
+  "lastUpdate": "2026-12-08T15:16:30.894Z",
   "source": "JMA list.json",
-  "totalInList": 308,
-  "totalUsable": 262,
+  "totalInList": 307,
+  "totalUsable": 261,
   "events": [
+    {
+      "id": "20261208170346_20261208170103_VXSE5k_1.json",
+      "time": "2026-12-08T17:01:00+09:00",
+      "region": "熊本県天草・芦北地方",
+      "regionEn": "Amakusa and Ashikita Region,  Kumamoto Prefecture",
+      "magnitude": "2.5",
+      "maxIntensity": "1",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261208170346_20261208170103_VXSE5k_1.json"
+    },
     {
       "id": "20261208124704_20261208124408_VXSE5k_1.json",
       "time": "2026-12-08T12:44:00+09:00",
@@ -293,16 +303,6 @@
       "maxIntensity": "1",
       "title": "震源・震度情報",
       "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261201215610_20261201215303_VXSE5k_1.json"
-    },
-    {
-      "id": "20261201085710_20261201085255_VXSE5k_1.json",
-      "time": "2026-12-01T08:52:00+09:00",
-      "region": "五島列島近海",
-      "regionEn": "Adjacent Sea of Goto Islands",
-      "magnitude": "2.1",
-      "maxIntensity": "1",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261201085710_20261201085255_VXSE5k_1.json"
     }
   ]
 }
