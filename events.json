@@ -1,9 +1,29 @@
 {
-  "lastUpdate": "2026-12-10T04:24:02.919Z",
+  "lastUpdate": "2026-12-10T19:59:00.240Z",
   "source": "JMA list.json",
-  "totalInList": 301,
-  "totalUsable": 261,
+  "totalInList": 298,
+  "totalUsable": 258,
   "events": [
+    {
+      "id": "20261211023434_20261211023150_VXSE5k_1.json",
+      "time": "2026-12-11T02:31:00+09:00",
+      "region": "鹿児島県薩摩地方",
+      "regionEn": "Satsuma Region, Kagoshima Prefecture",
+      "magnitude": "2.2",
+      "maxIntensity": "1",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261211023434_20261211023150_VXSE5k_1.json"
+    },
+    {
+      "id": "20261210172028_20261210171738_VXSE5k_1.json",
+      "time": "2026-12-10T17:17:00+09:00",
+      "region": "種子島近海",
+      "regionEn": "Adjacent Sea of Tanegashima Island",
+      "magnitude": "3.1",
+      "maxIntensity": "1",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261210172028_20261210171738_VXSE5k_1.json"
+    },
     {
       "id": "20261210100258_20261210100022_VXSE5k_1.json",
       "time": "2026-12-10T10:00:00+09:00",
@@ -283,26 +303,6 @@
       "maxIntensity": "1",
       "title": "震源・震度情報",
       "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261204145944_20261204145700_VXSE5k_1.json"
-    },
-    {
-      "id": "20261204045511_20261204045200_VXSE5k_1.json",
-      "time": "2026-12-04T04:51:00+09:00",
-      "region": "東京都多摩東部",
-      "regionEn": "Eastern Tama, Tokyo",
-      "magnitude": "3.9",
-      "maxIntensity": "1",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261204045511_20261204045200_VXSE5k_1.json"
-    },
-    {
-      "id": "20261203190116_20261203185903_VXSE5k_1.json",
-      "time": "2026-12-03T18:59:00+09:00",
-      "region": "熊本県天草・芦北地方",
-      "regionEn": "Amakusa and Ashikita Region,  Kumamoto Prefecture",
-      "magnitude": "2.5",
-      "maxIntensity": "1",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261203190116_20261203185903_VXSE5k_1.json"
     }
   ]
 }
