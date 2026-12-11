@@ -1,9 +1,59 @@
 {
-  "lastUpdate": "2026-12-10T19:59:00.240Z",
+  "lastUpdate": "2026-12-11T10:03:45.807Z",
   "source": "JMA list.json",
-  "totalInList": 298,
-  "totalUsable": 258,
+  "totalInList": 299,
+  "totalUsable": 259,
   "events": [
+    {
+      "id": "20261211165453_20261211165216_VXSE5k_1.json",
+      "time": "2026-12-11T16:52:00+09:00",
+      "region": "網走地方",
+      "regionEn": "Abashiri Region, Hokkaido",
+      "magnitude": "2.7",
+      "maxIntensity": "1",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261211165453_20261211165216_VXSE5k_1.json"
+    },
+    {
+      "id": "20261211164329_20261211164029_VXSE5k_1.json",
+      "time": "2026-12-11T16:40:00+09:00",
+      "region": "宮城県沖",
+      "regionEn": "Off the Coast of Miyagi Prefecture",
+      "magnitude": "4.3",
+      "maxIntensity": "2",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261211164329_20261211164029_VXSE5k_1.json"
+    },
+    {
+      "id": "20261211151644_20261211151403_VXSE5k_1.json",
+      "time": "2026-12-11T15:14:00+09:00",
+      "region": "熊本県天草・芦北地方",
+      "regionEn": "Amakusa and Ashikita Region,  Kumamoto Prefecture",
+      "magnitude": "2.4",
+      "maxIntensity": "1",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261211151644_20261211151403_VXSE5k_1.json"
+    },
+    {
+      "id": "20261211124425_20261211124106_VXSE5k_1.json",
+      "time": "2026-12-11T12:41:00+09:00",
+      "region": "熊本県天草・芦北地方",
+      "regionEn": "Amakusa and Ashikita Region,  Kumamoto Prefecture",
+      "magnitude": "2.3",
+      "maxIntensity": "1",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261211124425_20261211124106_VXSE5k_1.json"
+    },
+    {
+      "id": "20261211115735_20261211115428_VXSE5k_1.json",
+      "time": "2026-12-11T11:54:00+09:00",
+      "region": "長野県北部",
+      "regionEn": "Northern Nagano Prefecture",
+      "magnitude": "2.3",
+      "maxIntensity": "1",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261211115735_20261211115428_VXSE5k_1.json"
+    },
     {
       "id": "20261211023434_20261211023150_VXSE5k_1.json",
       "time": "2026-12-11T02:31:00+09:00",
@@ -253,56 +303,6 @@
       "maxIntensity": "2",
       "title": "震源・震度情報",
       "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261206053153_20261206052849_VXSE5k_1.json"
-    },
-    {
-      "id": "20261205221443_20261205221159_VXSE5k_1.json",
-      "time": "2026-12-05T22:11:00+09:00",
-      "region": "青森県東方沖",
-      "regionEn": "Off the east Coast of Aomori Prefecture",
-      "magnitude": "3.4",
-      "maxIntensity": "1",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261205221443_20261205221159_VXSE5k_1.json"
-    },
-    {
-      "id": "20261205012850_20261205012544_VXSE5k_1.json",
-      "time": "2026-12-05T01:25:00+09:00",
-      "region": "茨城県北部",
-      "regionEn": "Northern Ibaraki Prefecture",
-      "magnitude": "3.7",
-      "maxIntensity": "2",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261205012850_20261205012544_VXSE5k_1.json"
-    },
-    {
-      "id": "20261204223136_20261204222840_VXSE5k_1.json",
-      "time": "2026-12-04T22:28:00+09:00",
-      "region": "熊本県熊本地方",
-      "regionEn": "Kumamoto Region, Kumamoto Prefecture",
-      "magnitude": "2.8",
-      "maxIntensity": "1",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261204223136_20261204222840_VXSE5k_1.json"
-    },
-    {
-      "id": "20261204183527_20261204183242_VXSE5k_1.json",
-      "time": "2026-12-04T18:32:00+09:00",
-      "region": "福島県沖",
-      "regionEn": "Off the Coast of Fukushima Prefecture",
-      "magnitude": "4.0",
-      "maxIntensity": "1",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261204183527_20261204183242_VXSE5k_1.json"
-    },
-    {
-      "id": "20261204145944_20261204145700_VXSE5k_1.json",
-      "time": "2026-12-04T14:57:00+09:00",
-      "region": "沖縄本島近海",
-      "regionEn": "Adjacent Sea of Okinawa Main Island",
-      "magnitude": "3.6",
-      "maxIntensity": "1",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261204145944_20261204145700_VXSE5k_1.json"
     }
   ]
 }
