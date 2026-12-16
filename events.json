@@ -1,9 +1,29 @@
 {
-  "lastUpdate": "2026-12-16T16:12:14.288Z",
+  "lastUpdate": "2026-12-16T23:09:30.382Z",
   "source": "JMA list.json",
-  "totalInList": 301,
-  "totalUsable": 262,
+  "totalInList": 302,
+  "totalUsable": 263,
   "events": [
+    {
+      "id": "20261217063905_20261217063629_VXSE5k_1.json",
+      "time": "2026-12-17T06:36:00+09:00",
+      "region": "熊本県天草・芦北地方",
+      "regionEn": "Amakusa and Ashikita Region,  Kumamoto Prefecture",
+      "magnitude": "3.2",
+      "maxIntensity": "1",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261217063905_20261217063629_VXSE5k_1.json"
+    },
+    {
+      "id": "20261217062645_20261217062417_VXSE5k_1.json",
+      "time": "2026-12-17T06:24:00+09:00",
+      "region": "福井県嶺南",
+      "regionEn": "Reinan,  Fukui Prefecture",
+      "magnitude": "2.5",
+      "maxIntensity": "1",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261217062645_20261217062417_VXSE5k_1.json"
+    },
     {
       "id": "20261217010408_20261217010133_VXSE5k_1.json",
       "time": "2026-12-17T01:01:00+09:00",
@@ -283,26 +303,6 @@
       "maxIntensity": "1",
       "title": "震源・震度情報",
       "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261212122447_20261212122201_VXSE5k_1.json"
-    },
-    {
-      "id": "20261212044731_20261212044444_VXSE5k_1.json",
-      "time": "2026-12-12T04:44:00+09:00",
-      "region": "熊本県熊本地方",
-      "regionEn": "Kumamoto Region, Kumamoto Prefecture",
-      "magnitude": "3.2",
-      "maxIntensity": "2",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261212044731_20261212044444_VXSE5k_1.json"
-    },
-    {
-      "id": "20261212005745_20261212005333_VXSE5k_1.json",
-      "time": "2026-12-12T00:53:00+09:00",
-      "region": "福島県沖",
-      "regionEn": "Off the Coast of Fukushima Prefecture",
-      "magnitude": "4.7",
-      "maxIntensity": "2",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261212005745_20261212005333_VXSE5k_1.json"
     }
   ]
 }
