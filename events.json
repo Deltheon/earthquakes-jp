@@ -1,9 +1,19 @@
 {
-  "lastUpdate": "2026-12-16T23:09:30.382Z",
+  "lastUpdate": "2026-12-17T03:23:48.941Z",
   "source": "JMA list.json",
-  "totalInList": 302,
-  "totalUsable": 263,
+  "totalInList": 301,
+  "totalUsable": 262,
   "events": [
+    {
+      "id": "20261217113420_20261217113152_VXSE5k_1.json",
+      "time": "2026-12-17T11:31:00+09:00",
+      "region": "熊本県熊本地方",
+      "regionEn": "Kumamoto Region, Kumamoto Prefecture",
+      "magnitude": "3.2",
+      "maxIntensity": "2",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261217113420_20261217113152_VXSE5k_1.json"
+    },
     {
       "id": "20261217063905_20261217063629_VXSE5k_1.json",
       "time": "2026-12-17T06:36:00+09:00",
@@ -293,16 +303,6 @@
       "maxIntensity": "1",
       "title": "震源・震度情報",
       "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261213001714_20261213001351_VXSE5k_1.json"
-    },
-    {
-      "id": "20261212122447_20261212122201_VXSE5k_1.json",
-      "time": "2026-12-12T12:22:00+09:00",
-      "region": "山口県北部",
-      "regionEn": "Northern Yamaguchi Prefecture",
-      "magnitude": "3.3",
-      "maxIntensity": "1",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261212122447_20261212122201_VXSE5k_1.json"
     }
   ]
 }
