@@ -1,9 +1,19 @@
 {
-  "lastUpdate": "2026-12-18T05:43:40.906Z",
+  "lastUpdate": "2026-12-18T11:56:29.217Z",
   "source": "JMA list.json",
-  "totalInList": 298,
+  "totalInList": 296,
   "totalUsable": 261,
   "events": [
+    {
+      "id": "20261218201719_20261218201435_VXSE5k_1.json",
+      "time": "2026-12-18T20:14:00+09:00",
+      "region": "根室半島南東沖",
+      "regionEn": "Off the southeast Coast of the Nemuro Peninsula",
+      "magnitude": "4.1",
+      "maxIntensity": "2",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261218201719_20261218201435_VXSE5k_1.json"
+    },
     {
       "id": "20261218131332_20261218131031_VXSE5k_1.json",
       "time": "2026-12-18T13:10:00+09:00",
@@ -293,16 +303,6 @@
       "maxIntensity": "3",
       "title": "震源・震度情報",
       "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261214015706_20261214015359_VXSE5k_1.json"
-    },
-    {
-      "id": "20261214011628_20261214011353_VXSE5k_1.json",
-      "time": "2026-12-14T01:13:00+09:00",
-      "region": "秋田県内陸北部",
-      "regionEn": "Northern Inland of Akita Prefecture",
-      "magnitude": "3.2",
-      "maxIntensity": "1",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261214011628_20261214011353_VXSE5k_1.json"
     }
   ]
 }
