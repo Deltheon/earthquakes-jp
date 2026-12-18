@@ -1,9 +1,29 @@
 {
-  "lastUpdate": "2026-12-18T00:09:58.445Z",
+  "lastUpdate": "2026-12-18T05:43:40.906Z",
   "source": "JMA list.json",
   "totalInList": 298,
   "totalUsable": 261,
   "events": [
+    {
+      "id": "20261218131332_20261218131031_VXSE5k_1.json",
+      "time": "2026-12-18T13:10:00+09:00",
+      "region": "島根県東部",
+      "regionEn": "Eastern Shimane Prefecture",
+      "magnitude": "3.0",
+      "maxIntensity": "1",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261218131332_20261218131031_VXSE5k_1.json"
+    },
+    {
+      "id": "20261218124301_20261218124013_VXSE5k_1.json",
+      "time": "2026-12-18T12:40:00+09:00",
+      "region": "熊本県天草・芦北地方",
+      "regionEn": "Amakusa and Ashikita Region,  Kumamoto Prefecture",
+      "magnitude": "2.8",
+      "maxIntensity": "1",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261218124301_20261218124013_VXSE5k_1.json"
+    },
     {
       "id": "20261217184924_20261217184635_VXSE5k_1.json",
       "time": "2026-12-17T18:46:00+09:00",
@@ -283,26 +303,6 @@
       "maxIntensity": "1",
       "title": "震源・震度情報",
       "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261214011628_20261214011353_VXSE5k_1.json"
-    },
-    {
-      "id": "20261213171646_20261213171412_VXSE5k_1.json",
-      "time": "2026-12-13T17:14:00+09:00",
-      "region": "紀伊水道",
-      "regionEn": "Kiisuido Strait",
-      "magnitude": "2.7",
-      "maxIntensity": "1",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261213171646_20261213171412_VXSE5k_1.json"
-    },
-    {
-      "id": "20261213164908_20261213164624_VXSE5k_1.json",
-      "time": "2026-12-13T16:46:00+09:00",
-      "region": "京都府南部",
-      "regionEn": "Southern Kyoto Prefecture",
-      "magnitude": "3.4",
-      "maxIntensity": "2",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261213164908_20261213164624_VXSE5k_1.json"
     }
   ]
 }
