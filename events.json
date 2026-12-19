@@ -1,9 +1,39 @@
 {
-  "lastUpdate": "2026-12-19T00:47:13.257Z",
+  "lastUpdate": "2026-12-19T05:54:00.794Z",
   "source": "JMA list.json",
-  "totalInList": 267,
-  "totalUsable": 229,
+  "totalInList": 262,
+  "totalUsable": 224,
   "events": [
+    {
+      "id": "20261219124616_20261219124355_VXSE5k_1.json",
+      "time": "2026-12-19T12:43:00+09:00",
+      "region": "福井県嶺北",
+      "regionEn": "Reihoku,  Fukui Prefecture",
+      "magnitude": "2.7",
+      "maxIntensity": "1",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261219124616_20261219124355_VXSE5k_1.json"
+    },
+    {
+      "id": "20261219121555_20261219121242_VXSE5k_1.json",
+      "time": "2026-12-19T12:12:00+09:00",
+      "region": "駿河湾",
+      "regionEn": "Suruga Bay",
+      "magnitude": "3.7",
+      "maxIntensity": "2",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261219121555_20261219121242_VXSE5k_1.json"
+    },
+    {
+      "id": "20261219111952_20261219111619_VXSE5k_1.json",
+      "time": "2026-12-19T11:16:00+09:00",
+      "region": "福井県嶺北",
+      "regionEn": "Reihoku,  Fukui Prefecture",
+      "magnitude": "4.0",
+      "maxIntensity": "3",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261219111952_20261219111619_VXSE5k_1.json"
+    },
     {
       "id": "20261219083006_20261219082735_VXSE5k_1.json",
       "time": "2026-12-19T08:27:00+09:00",
@@ -273,36 +303,6 @@
       "maxIntensity": "1",
       "title": "震源・震度情報",
       "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261216110719_20261216110435_VXSE5k_1.json"
-    },
-    {
-      "id": "20261216105026_20261216104742_VXSE5k_1.json",
-      "time": "2026-12-16T10:47:00+09:00",
-      "region": "熊本県天草・芦北地方",
-      "regionEn": "Amakusa and Ashikita Region,  Kumamoto Prefecture",
-      "magnitude": "2.9",
-      "maxIntensity": "2",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261216105026_20261216104742_VXSE5k_1.json"
-    },
-    {
-      "id": "20261216100700_20261216100202_VXSE5k_1.json",
-      "time": "2026-12-16T10:02:00+09:00",
-      "region": "小笠原諸島西方沖",
-      "regionEn": "Off the west Coast of Ogasawara Islands",
-      "magnitude": "6.0",
-      "maxIntensity": "2",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261216100700_20261216100202_VXSE5k_1.json"
-    },
-    {
-      "id": "20261216033000_20261216032638_VXSE5k_1.json",
-      "time": "2026-12-16T03:26:00+09:00",
-      "region": "新島・神津島近海",
-      "regionEn": "Adjacent Sea of Niijima Island, Kozushima Island",
-      "magnitude": "2.5",
-      "maxIntensity": "1",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261216033000_20261216032638_VXSE5k_1.json"
     }
   ]
 }
