@@ -1,9 +1,19 @@
 {
-  "lastUpdate": "2026-12-19T19:42:34.863Z",
+  "lastUpdate": "2026-12-19T22:44:32.314Z",
   "source": "JMA list.json",
-  "totalInList": 252,
-  "totalUsable": 214,
+  "totalInList": 248,
+  "totalUsable": 210,
   "events": [
+    {
+      "id": "20261220063433_20261220063028_VXSE5k_1.json",
+      "time": "2026-12-20T06:30:00+09:00",
+      "region": "熊本県天草・芦北地方",
+      "regionEn": "Amakusa and Ashikita Region,  Kumamoto Prefecture",
+      "magnitude": "2.4",
+      "maxIntensity": "1",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261220063433_20261220063028_VXSE5k_1.json"
+    },
     {
       "id": "20261220015339_20261220015054_VXSE5k_1.json",
       "time": "2026-12-20T01:50:00+09:00",
@@ -293,16 +303,6 @@
       "maxIntensity": "1",
       "title": "震源・震度情報",
       "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261217010408_20261217010133_VXSE5k_1.json"
-    },
-    {
-      "id": "20261216181745_20261216181520_VXSE5k_1.json",
-      "time": "2026-12-16T18:15:00+09:00",
-      "region": "千葉県東方沖",
-      "regionEn": "Off the east Coast of Chiba Prefecture",
-      "magnitude": "2.8",
-      "maxIntensity": "1",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261216181745_20261216181520_VXSE5k_1.json"
     }
   ]
 }
