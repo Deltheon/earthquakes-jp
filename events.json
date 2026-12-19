@@ -1,9 +1,19 @@
 {
-  "lastUpdate": "2026-12-19T11:26:59.759Z",
+  "lastUpdate": "2026-12-19T15:59:44.276Z",
   "source": "JMA list.json",
-  "totalInList": 256,
-  "totalUsable": 218,
+  "totalInList": 250,
+  "totalUsable": 212,
   "events": [
+    {
+      "id": "20261219231606_20261219231317_VXSE5k_1.json",
+      "time": "2026-12-19T23:13:00+09:00",
+      "region": "沖縄本島近海",
+      "regionEn": "Adjacent Sea of Okinawa Main Island",
+      "magnitude": "3.3",
+      "maxIntensity": "1",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261219231606_20261219231317_VXSE5k_1.json"
+    },
     {
       "id": "20261219124616_20261219124355_VXSE5k_1.json",
       "time": "2026-12-19T12:43:00+09:00",
@@ -293,16 +303,6 @@
       "maxIntensity": "2",
       "title": "震源・震度情報",
       "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261216133650_20261216133408_VXSE5k_1.json"
-    },
-    {
-      "id": "20261216110719_20261216110435_VXSE5k_1.json",
-      "time": "2026-12-16T11:04:00+09:00",
-      "region": "和歌山県北部",
-      "regionEn": "Northern Wakayama Prefecture",
-      "magnitude": "2.7",
-      "maxIntensity": "1",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261216110719_20261216110435_VXSE5k_1.json"
     }
   ]
 }
