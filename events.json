@@ -1,9 +1,19 @@
 {
-  "lastUpdate": "2026-12-20T14:02:16.063Z",
+  "lastUpdate": "2026-12-20T18:41:49.343Z",
   "source": "JMA list.json",
-  "totalInList": 236,
-  "totalUsable": 200,
+  "totalInList": 229,
+  "totalUsable": 195,
   "events": [
+    {
+      "id": "20261221025406_20261221025119_VXSE5k_1.json",
+      "time": "2026-12-21T02:51:00+09:00",
+      "region": "宮城県北部",
+      "regionEn": "Northern Miyagi Prefecture",
+      "magnitude": "2.9",
+      "maxIntensity": "1",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261221025406_20261221025119_VXSE5k_1.json"
+    },
     {
       "id": "20261220162226_20261220161914_VXSE5k_1.json",
       "time": "2026-12-20T16:19:00+09:00",
@@ -293,16 +303,6 @@
       "maxIntensity": "1",
       "title": "震源・震度情報",
       "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261217063905_20261217063629_VXSE5k_1.json"
-    },
-    {
-      "id": "20261217062645_20261217062417_VXSE5k_1.json",
-      "time": "2026-12-17T06:24:00+09:00",
-      "region": "福井県嶺南",
-      "regionEn": "Reinan,  Fukui Prefecture",
-      "magnitude": "2.5",
-      "maxIntensity": "1",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261217062645_20261217062417_VXSE5k_1.json"
     }
   ]
 }
