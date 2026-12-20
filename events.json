@@ -1,9 +1,19 @@
 {
-  "lastUpdate": "2026-12-20T01:39:23.672Z",
+  "lastUpdate": "2026-12-20T07:33:17.323Z",
   "source": "JMA list.json",
-  "totalInList": 248,
-  "totalUsable": 210,
+  "totalInList": 237,
+  "totalUsable": 201,
   "events": [
+    {
+      "id": "20261220162226_20261220161914_VXSE5k_1.json",
+      "time": "2026-12-20T16:19:00+09:00",
+      "region": "岐阜県飛騨地方",
+      "regionEn": "Hida, Gifu Prefecture",
+      "magnitude": "2.3",
+      "maxIntensity": "1",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261220162226_20261220161914_VXSE5k_1.json"
+    },
     {
       "id": "20261220063433_20261220063028_VXSE5k_1.json",
       "time": "2026-12-20T06:30:00+09:00",
@@ -293,16 +303,6 @@
       "maxIntensity": "1",
       "title": "震源・震度情報",
       "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261217062645_20261217062417_VXSE5k_1.json"
-    },
-    {
-      "id": "20261217010408_20261217010133_VXSE5k_1.json",
-      "time": "2026-12-17T01:01:00+09:00",
-      "region": "熊本県天草・芦北地方",
-      "regionEn": "Amakusa and Ashikita Region,  Kumamoto Prefecture",
-      "magnitude": "2.5",
-      "maxIntensity": "1",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261217010408_20261217010133_VXSE5k_1.json"
     }
   ]
 }
