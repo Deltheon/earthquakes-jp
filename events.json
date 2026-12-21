@@ -1,9 +1,49 @@
 {
-  "lastUpdate": "2026-12-21T01:26:34.494Z",
+  "lastUpdate": "2026-12-21T07:39:57.633Z",
   "source": "JMA list.json",
-  "totalInList": 227,
-  "totalUsable": 193,
+  "totalInList": 231,
+  "totalUsable": 195,
   "events": [
+    {
+      "id": "20261221155734_20261221155403_VXSE5k_1.json",
+      "time": "2026-12-21T15:54:00+09:00",
+      "region": "千葉県東方沖",
+      "regionEn": "Off the east Coast of Chiba Prefecture",
+      "magnitude": "4.3",
+      "maxIntensity": "3",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261221155734_20261221155403_VXSE5k_1.json"
+    },
+    {
+      "id": "20261221124849_20261221124614_VXSE5k_1.json",
+      "time": "2026-12-21T12:46:00+09:00",
+      "region": "長野県南部",
+      "regionEn": "Southern Nagano Prefecture",
+      "magnitude": "2.6",
+      "maxIntensity": "1",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261221124849_20261221124614_VXSE5k_1.json"
+    },
+    {
+      "id": "20261221115241_20261221114937_VXSE5k_1.json",
+      "time": "2026-12-21T11:49:00+09:00",
+      "region": "愛媛県南予",
+      "regionEn": "Nanyo,  Ehime Prefecture",
+      "magnitude": "3.1",
+      "maxIntensity": "1",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261221115241_20261221114937_VXSE5k_1.json"
+    },
+    {
+      "id": "20261221114841_20261221114555_VXSE5k_1.json",
+      "time": "2026-12-21T11:45:00+09:00",
+      "region": "熊本県天草・芦北地方",
+      "regionEn": "Amakusa and Ashikita Region,  Kumamoto Prefecture",
+      "magnitude": "2.5",
+      "maxIntensity": "1",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261221114841_20261221114555_VXSE5k_1.json"
+    },
     {
       "id": "20261221025406_20261221025119_VXSE5k_1.json",
       "time": "2026-12-21T02:51:00+09:00",
@@ -263,46 +303,6 @@
       "maxIntensity": "2",
       "title": "震源・震度情報",
       "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261217144854_20261217144603_VXSE5k_1.json"
-    },
-    {
-      "id": "20261217143754_20261217143518_VXSE5k_1.json",
-      "time": "2026-12-17T14:35:00+09:00",
-      "region": "日高地方中部",
-      "regionEn": "Central Hidaka Region, Hokkaido",
-      "magnitude": "3.0",
-      "maxIntensity": "1",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261217143754_20261217143518_VXSE5k_1.json"
-    },
-    {
-      "id": "20261217141429_20261217141228_VXSE5k_1.json",
-      "time": "2026-12-17T14:08:00+09:00",
-      "region": "静岡県西部",
-      "regionEn": "Western Shizuoka Prefecture",
-      "magnitude": "2.5",
-      "maxIntensity": "1",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261217141429_20261217141228_VXSE5k_1.json"
-    },
-    {
-      "id": "20261217113420_20261217113152_VXSE5k_1.json",
-      "time": "2026-12-17T11:31:00+09:00",
-      "region": "熊本県熊本地方",
-      "regionEn": "Kumamoto Region, Kumamoto Prefecture",
-      "magnitude": "3.2",
-      "maxIntensity": "2",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261217113420_20261217113152_VXSE5k_1.json"
-    },
-    {
-      "id": "20261217063905_20261217063629_VXSE5k_1.json",
-      "time": "2026-12-17T06:36:00+09:00",
-      "region": "熊本県天草・芦北地方",
-      "regionEn": "Amakusa and Ashikita Region,  Kumamoto Prefecture",
-      "magnitude": "3.2",
-      "maxIntensity": "1",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261217063905_20261217063629_VXSE5k_1.json"
     }
   ]
 }
