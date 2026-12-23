@@ -1,9 +1,19 @@
 {
-  "lastUpdate": "2026-12-23T15:01:09.792Z",
+  "lastUpdate": "2026-12-23T20:49:45.091Z",
   "source": "JMA list.json",
   "totalInList": 211,
   "totalUsable": 179,
   "events": [
+    {
+      "id": "20261224001333_20261224001104_VXSE5k_1.json",
+      "time": "2026-12-24T00:11:00+09:00",
+      "region": "茨城県沖",
+      "regionEn": "Off the Coast of Ibaraki Prefecture",
+      "magnitude": "3.0",
+      "maxIntensity": "1",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261224001333_20261224001104_VXSE5k_1.json"
+    },
     {
       "id": "20261223220607_20261223220239_VXSE5k_1.json",
       "time": "2026-12-23T22:03:00+09:00",
@@ -293,16 +303,6 @@
       "maxIntensity": "5+",
       "title": "震源・震度情報",
       "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261218221006_20261218215508_VXSE5k_2.json"
-    },
-    {
-      "id": "20261218215953_20261218215508_VXSE5k_1.json",
-      "time": "2026-12-18T21:55:00+09:00",
-      "region": "北海道東方沖",
-      "regionEn": "Off the east Coast of Hokkaido",
-      "magnitude": "7.2",
-      "maxIntensity": "5+",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261218215953_20261218215508_VXSE5k_1.json"
     }
   ]
 }
