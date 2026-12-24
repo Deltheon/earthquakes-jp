@@ -1,9 +1,39 @@
 {
-  "lastUpdate": "2026-12-24T01:07:27.318Z",
+  "lastUpdate": "2026-12-24T07:40:33.085Z",
   "source": "JMA list.json",
-  "totalInList": 209,
-  "totalUsable": 179,
+  "totalInList": 212,
+  "totalUsable": 182,
   "events": [
+    {
+      "id": "20261224131020_20261224130636_VXSE5k_1.json",
+      "time": "2026-12-24T13:06:00+09:00",
+      "region": "千葉県南東沖",
+      "regionEn": "Off the southeast Coast of Chiba Prefecture",
+      "magnitude": "4.9",
+      "maxIntensity": "2",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261224131020_20261224130636_VXSE5k_1.json"
+    },
+    {
+      "id": "20261224105903_20261224105551_VXSE5k_1.json",
+      "time": "2026-12-24T10:55:00+09:00",
+      "region": "愛媛県南予",
+      "regionEn": "Nanyo,  Ehime Prefecture",
+      "magnitude": "4.0",
+      "maxIntensity": "2",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261224105903_20261224105551_VXSE5k_1.json"
+    },
+    {
+      "id": "20261224104757_20261224104504_VXSE5k_1.json",
+      "time": "2026-12-24T10:45:00+09:00",
+      "region": "宮城県沖",
+      "regionEn": "Off the Coast of Miyagi Prefecture",
+      "magnitude": "3.8",
+      "maxIntensity": "1",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261224104757_20261224104504_VXSE5k_1.json"
+    },
     {
       "id": "20261224072544_20261224072304_VXSE5k_1.json",
       "time": "2026-12-24T07:23:00+09:00",
@@ -273,36 +303,6 @@
       "maxIntensity": "1",
       "title": "震源・震度情報",
       "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261219062256_20261219062015_VXSE5k_1.json"
-    },
-    {
-      "id": "20261219044339_20261219044056_VXSE5k_1.json",
-      "time": "2026-12-19T04:40:00+09:00",
-      "region": "栃木県北部",
-      "regionEn": "Northern Tochigi Prefecture",
-      "magnitude": "2.9",
-      "maxIntensity": "1",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261219044339_20261219044056_VXSE5k_1.json"
-    },
-    {
-      "id": "20261219033726_20261219033440_VXSE5k_1.json",
-      "time": "2026-12-19T03:34:00+09:00",
-      "region": "栃木県北部",
-      "regionEn": "Northern Tochigi Prefecture",
-      "magnitude": "3.1",
-      "maxIntensity": "1",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261219033726_20261219033440_VXSE5k_1.json"
-    },
-    {
-      "id": "20261219015300_20261219015024_VXSE5k_1.json",
-      "time": "2026-12-19T01:50:00+09:00",
-      "region": "熊本県天草・芦北地方",
-      "regionEn": "Amakusa and Ashikita Region,  Kumamoto Prefecture",
-      "magnitude": "2.5",
-      "maxIntensity": "1",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261219015300_20261219015024_VXSE5k_1.json"
     }
   ]
 }
