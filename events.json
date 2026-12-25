@@ -1,9 +1,39 @@
 {
-  "lastUpdate": "2026-12-24T20:45:54.841Z",
+  "lastUpdate": "2026-12-25T01:02:23.734Z",
   "source": "JMA list.json",
   "totalInList": 210,
-  "totalUsable": 180,
+  "totalUsable": 177,
   "events": [
+    {
+      "id": "20261225080836_20261225080035_VXSE5k_2.json",
+      "time": "2026-12-25T08:00:00+09:00",
+      "region": "神奈川県東部",
+      "regionEn": "Eastern Kanagawa Prefecture",
+      "magnitude": "4.3",
+      "maxIntensity": "3",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261225080836_20261225080035_VXSE5k_2.json"
+    },
+    {
+      "id": "20261225080507_20261225080035_VXSE5k_1.json",
+      "time": "2026-12-25T08:00:00+09:00",
+      "region": "神奈川県東部",
+      "regionEn": "Eastern Kanagawa Prefecture",
+      "magnitude": "4.3",
+      "maxIntensity": "3",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261225080507_20261225080035_VXSE5k_1.json"
+    },
+    {
+      "id": "20261225062853_20261225062556_VXSE5k_1.json",
+      "time": "2026-12-25T06:25:00+09:00",
+      "region": "茨城県南部",
+      "regionEn": "Southern Ibaraki Prefecture",
+      "magnitude": "3.5",
+      "maxIntensity": "2",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261225062853_20261225062556_VXSE5k_1.json"
+    },
     {
       "id": "20261224194814_20261224194533_VXSE5k_1.json",
       "time": "2026-12-24T19:45:00+09:00",
@@ -273,36 +303,6 @@
       "maxIntensity": "1",
       "title": "震源・震度情報",
       "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261219124616_20261219124355_VXSE5k_1.json"
-    },
-    {
-      "id": "20261219121555_20261219121242_VXSE5k_1.json",
-      "time": "2026-12-19T12:12:00+09:00",
-      "region": "駿河湾",
-      "regionEn": "Suruga Bay",
-      "magnitude": "3.7",
-      "maxIntensity": "2",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261219121555_20261219121242_VXSE5k_1.json"
-    },
-    {
-      "id": "20261219111952_20261219111619_VXSE5k_1.json",
-      "time": "2026-12-19T11:16:00+09:00",
-      "region": "福井県嶺北",
-      "regionEn": "Reihoku,  Fukui Prefecture",
-      "magnitude": "4.0",
-      "maxIntensity": "3",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261219111952_20261219111619_VXSE5k_1.json"
-    },
-    {
-      "id": "20261219083006_20261219082735_VXSE5k_1.json",
-      "time": "2026-12-19T08:27:00+09:00",
-      "region": "福井県嶺北",
-      "regionEn": "Reihoku,  Fukui Prefecture",
-      "magnitude": "2.4",
-      "maxIntensity": "1",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261219083006_20261219082735_VXSE5k_1.json"
     }
   ]
 }
