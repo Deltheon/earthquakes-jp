@@ -1,9 +1,19 @@
 {
-  "lastUpdate": "2026-12-26T18:43:09.854Z",
+  "lastUpdate": "2026-12-26T22:36:54.435Z",
   "source": "JMA list.json",
-  "totalInList": 195,
-  "totalUsable": 162,
+  "totalInList": 194,
+  "totalUsable": 161,
   "events": [
+    {
+      "id": "20261227061114_20261227060906_VXSE5k_1.json",
+      "time": "2026-12-27T06:06:00+09:00",
+      "region": "茨城県北部",
+      "regionEn": "Northern Ibaraki Prefecture",
+      "magnitude": "2.5",
+      "maxIntensity": "1",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261227061114_20261227060906_VXSE5k_1.json"
+    },
     {
       "id": "20261226164716_20261226164428_VXSE5k_1.json",
       "time": "2026-12-26T16:44:00+09:00",
@@ -293,16 +303,6 @@
       "maxIntensity": "1",
       "title": "震源・震度情報",
       "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261221114841_20261221114555_VXSE5k_1.json"
-    },
-    {
-      "id": "20261221025406_20261221025119_VXSE5k_1.json",
-      "time": "2026-12-21T02:51:00+09:00",
-      "region": "宮城県北部",
-      "regionEn": "Northern Miyagi Prefecture",
-      "magnitude": "2.9",
-      "maxIntensity": "1",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261221025406_20261221025119_VXSE5k_1.json"
     }
   ]
 }
