@@ -1,9 +1,19 @@
 {
-  "lastUpdate": "2026-12-26T06:57:12.773Z",
+  "lastUpdate": "2026-12-26T13:59:00.356Z",
   "source": "JMA list.json",
   "totalInList": 199,
   "totalUsable": 166,
   "events": [
+    {
+      "id": "20261226164716_20261226164428_VXSE5k_1.json",
+      "time": "2026-12-26T16:44:00+09:00",
+      "region": "新潟県下越地方",
+      "regionEn": "Kaetsu, Niigata Prefecture",
+      "magnitude": "2.3",
+      "maxIntensity": "1",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261226164716_20261226164428_VXSE5k_1.json"
+    },
     {
       "id": "20261226123314_20261226123026_VXSE5k_1.json",
       "time": "2026-12-26T12:30:00+09:00",
@@ -293,16 +303,6 @@
       "maxIntensity": "1",
       "title": "震源・震度情報",
       "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261221025406_20261221025119_VXSE5k_1.json"
-    },
-    {
-      "id": "20261220162226_20261220161914_VXSE5k_1.json",
-      "time": "2026-12-20T16:19:00+09:00",
-      "region": "岐阜県飛騨地方",
-      "regionEn": "Hida, Gifu Prefecture",
-      "magnitude": "2.3",
-      "maxIntensity": "1",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261220162226_20261220161914_VXSE5k_1.json"
     }
   ]
 }
