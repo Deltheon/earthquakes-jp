@@ -1,9 +1,19 @@
 {
-  "lastUpdate": "2026-12-25T20:45:12.947Z",
+  "lastUpdate": "2026-12-26T00:51:24.323Z",
   "source": "JMA list.json",
-  "totalInList": 207,
-  "totalUsable": 172,
+  "totalInList": 197,
+  "totalUsable": 164,
   "events": [
+    {
+      "id": "20261226093444_20261226093214_VXSE5k_1.json",
+      "time": "2026-12-26T09:32:00+09:00",
+      "region": "山口県中部",
+      "regionEn": "Central Yamaguchi Prefecture",
+      "magnitude": "3.1",
+      "maxIntensity": "1",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261226093444_20261226093214_VXSE5k_1.json"
+    },
     {
       "id": "20261225215246_20261225214906_VXSE5k_1.json",
       "time": "2026-12-25T21:49:00+09:00",
@@ -293,16 +303,6 @@
       "maxIntensity": "2",
       "title": "震源・震度情報",
       "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261220015339_20261220015054_VXSE5k_1.json"
-    },
-    {
-      "id": "20261220015119_20261220014828_VXSE5k_1.json",
-      "time": "2026-12-20T01:48:00+09:00",
-      "region": "岩手県沖",
-      "regionEn": "Off the Coast of Iwate Prefecture",
-      "magnitude": "3.2",
-      "maxIntensity": "1",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261220015119_20261220014828_VXSE5k_1.json"
     }
   ]
 }
