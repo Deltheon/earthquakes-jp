@@ -1,9 +1,19 @@
 {
-  "lastUpdate": "2026-12-28T07:41:28.360Z",
+  "lastUpdate": "2026-12-28T18:30:01.468Z",
   "source": "JMA list.json",
-  "totalInList": 202,
-  "totalUsable": 165,
+  "totalInList": 199,
+  "totalUsable": 162,
   "events": [
+    {
+      "id": "20261228173936_20261228173635_VXSE5k_1.json",
+      "time": "2026-12-28T17:36:00+09:00",
+      "region": "和歌山県北部",
+      "regionEn": "Northern Wakayama Prefecture",
+      "magnitude": "1.8",
+      "maxIntensity": "1",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261228173936_20261228173635_VXSE5k_1.json"
+    },
     {
       "id": "20261228153747_20261228153504_VXSE5k_1.json",
       "time": "2026-12-28T15:35:00+09:00",
@@ -293,16 +303,6 @@
       "maxIntensity": "1",
       "title": "震源・震度情報",
       "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261224001333_20261224001104_VXSE5k_1.json"
-    },
-    {
-      "id": "20261223220607_20261223220239_VXSE5k_1.json",
-      "time": "2026-12-23T22:03:00+09:00",
-      "region": "トカラ列島近海",
-      "regionEn": "Adjacent Sea of Tokara Islands",
-      "magnitude": "2.0",
-      "maxIntensity": "1",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261223220607_20261223220239_VXSE5k_1.json"
     }
   ]
 }
