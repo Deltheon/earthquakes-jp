@@ -1,9 +1,19 @@
 {
-  "lastUpdate": "2026-12-28T18:30:01.468Z",
+  "lastUpdate": "2026-12-29T02:03:21.910Z",
   "source": "JMA list.json",
-  "totalInList": 199,
-  "totalUsable": 162,
+  "totalInList": 200,
+  "totalUsable": 163,
   "events": [
+    {
+      "id": "20261229060554_20261229060325_VXSE5k_1.json",
+      "time": "2026-12-29T06:03:00+09:00",
+      "region": "長野県南部",
+      "regionEn": "Southern Nagano Prefecture",
+      "magnitude": "2.9",
+      "maxIntensity": "1",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261229060554_20261229060325_VXSE5k_1.json"
+    },
     {
       "id": "20261228173936_20261228173635_VXSE5k_1.json",
       "time": "2026-12-28T17:36:00+09:00",
@@ -293,16 +303,6 @@
       "maxIntensity": "1",
       "title": "震源・震度情報",
       "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261224065312_20261224065048_VXSE5k_1.json"
-    },
-    {
-      "id": "20261224001333_20261224001104_VXSE5k_1.json",
-      "time": "2026-12-24T00:11:00+09:00",
-      "region": "茨城県沖",
-      "regionEn": "Off the Coast of Ibaraki Prefecture",
-      "magnitude": "3.0",
-      "maxIntensity": "1",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261224001333_20261224001104_VXSE5k_1.json"
     }
   ]
 }
