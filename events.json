@@ -1,9 +1,59 @@
 {
-  "lastUpdate": "2026-12-30T03:36:57.804Z",
+  "lastUpdate": "2026-12-30T11:30:51.044Z",
   "source": "JMA list.json",
-  "totalInList": 194,
-  "totalUsable": 159,
+  "totalInList": 198,
+  "totalUsable": 163,
   "events": [
+    {
+      "id": "20261230163452_20261230163213_VXSE5k_1.json",
+      "time": "2026-12-30T16:32:00+09:00",
+      "region": "宮城県北部",
+      "regionEn": "Northern Miyagi Prefecture",
+      "magnitude": "4.0",
+      "maxIntensity": "1",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261230163452_20261230163213_VXSE5k_1.json"
+    },
+    {
+      "id": "20261230154201_20261230153818_VXSE5k_1.json",
+      "time": "2026-12-30T15:38:00+09:00",
+      "region": "根室半島南東沖",
+      "regionEn": "Off the southeast Coast of the Nemuro Peninsula",
+      "magnitude": "4.1",
+      "maxIntensity": "3",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261230154201_20261230153818_VXSE5k_1.json"
+    },
+    {
+      "id": "20261230152512_20261230152155_VXSE5k_1.json",
+      "time": "2026-12-30T15:21:00+09:00",
+      "region": "静岡県西部",
+      "regionEn": "Western Shizuoka Prefecture",
+      "magnitude": "2.4",
+      "maxIntensity": "1",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261230152512_20261230152155_VXSE5k_1.json"
+    },
+    {
+      "id": "20261230144633_20261230144402_VXSE5k_1.json",
+      "time": "2026-12-30T14:44:00+09:00",
+      "region": "茨城県北部",
+      "regionEn": "Northern Ibaraki Prefecture",
+      "magnitude": "3.4",
+      "maxIntensity": "1",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261230144633_20261230144402_VXSE5k_1.json"
+    },
+    {
+      "id": "20261230125719_20261230125502_VXSE5k_1.json",
+      "time": "2026-12-30T12:55:00+09:00",
+      "region": "青森県津軽南部",
+      "regionEn": "Southern Tsugaru, Aomori Prefecture",
+      "magnitude": "2.9",
+      "maxIntensity": "1",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261230125719_20261230125502_VXSE5k_1.json"
+    },
     {
       "id": "20261230111751_20261230111411_VXSE5k_1.json",
       "time": "2026-12-30T11:14:00+09:00",
@@ -253,56 +303,6 @@
       "maxIntensity": "1",
       "title": "震源・震度情報",
       "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261225171137_20261225170909_VXSE5k_1.json"
-    },
-    {
-      "id": "20261225080836_20261225080035_VXSE5k_2.json",
-      "time": "2026-12-25T08:00:00+09:00",
-      "region": "神奈川県東部",
-      "regionEn": "Eastern Kanagawa Prefecture",
-      "magnitude": "4.3",
-      "maxIntensity": "3",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261225080836_20261225080035_VXSE5k_2.json"
-    },
-    {
-      "id": "20261225080507_20261225080035_VXSE5k_1.json",
-      "time": "2026-12-25T08:00:00+09:00",
-      "region": "神奈川県東部",
-      "regionEn": "Eastern Kanagawa Prefecture",
-      "magnitude": "4.3",
-      "maxIntensity": "3",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261225080507_20261225080035_VXSE5k_1.json"
-    },
-    {
-      "id": "20261225062853_20261225062556_VXSE5k_1.json",
-      "time": "2026-12-25T06:25:00+09:00",
-      "region": "茨城県南部",
-      "regionEn": "Southern Ibaraki Prefecture",
-      "magnitude": "3.5",
-      "maxIntensity": "2",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261225062853_20261225062556_VXSE5k_1.json"
-    },
-    {
-      "id": "20261224194814_20261224194533_VXSE5k_1.json",
-      "time": "2026-12-24T19:45:00+09:00",
-      "region": "宮城県沖",
-      "regionEn": "Off the Coast of Miyagi Prefecture",
-      "magnitude": "3.5",
-      "maxIntensity": "1",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261224194814_20261224194533_VXSE5k_1.json"
-    },
-    {
-      "id": "20261224131020_20261224130636_VXSE5k_1.json",
-      "time": "2026-12-24T13:06:00+09:00",
-      "region": "千葉県南東沖",
-      "regionEn": "Off the southeast Coast of Chiba Prefecture",
-      "magnitude": "4.9",
-      "maxIntensity": "2",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261224131020_20261224130636_VXSE5k_1.json"
     }
   ]
 }
