@@ -1,9 +1,19 @@
 {
-  "lastUpdate": "2026-12-29T23:02:14.870Z",
+  "lastUpdate": "2026-12-30T03:36:57.804Z",
   "source": "JMA list.json",
-  "totalInList": 191,
-  "totalUsable": 158,
+  "totalInList": 194,
+  "totalUsable": 159,
   "events": [
+    {
+      "id": "20261230111751_20261230111411_VXSE5k_1.json",
+      "time": "2026-12-30T11:14:00+09:00",
+      "region": "青森県津軽北部",
+      "regionEn": "Northern Tsugaru, Aomori Prefecture",
+      "magnitude": "4.9",
+      "maxIntensity": "4",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261230111751_20261230111411_VXSE5k_1.json"
+    },
     {
       "id": "20261230005511_20261230005225_VXSE5k_1.json",
       "time": "2026-12-30T00:52:00+09:00",
@@ -293,16 +303,6 @@
       "maxIntensity": "2",
       "title": "震源・震度情報",
       "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261224131020_20261224130636_VXSE5k_1.json"
-    },
-    {
-      "id": "20261224105903_20261224105551_VXSE5k_1.json",
-      "time": "2026-12-24T10:55:00+09:00",
-      "region": "愛媛県南予",
-      "regionEn": "Nanyo,  Ehime Prefecture",
-      "magnitude": "4.0",
-      "maxIntensity": "2",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261224105903_20261224105551_VXSE5k_1.json"
     }
   ]
 }
