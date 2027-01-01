@@ -1,9 +1,19 @@
 {
-  "lastUpdate": "2027-01-01T18:04:28.166Z",
+  "lastUpdate": "2027-01-01T23:56:26.249Z",
   "source": "JMA list.json",
-  "totalInList": 202,
-  "totalUsable": 169,
+  "totalInList": 200,
+  "totalUsable": 167,
   "events": [
+    {
+      "id": "20270102033317_20270102033036_VXSE5k_1.json",
+      "time": "2027-01-02T03:30:00+09:00",
+      "region": "釧路沖",
+      "regionEn": "Off the Coast of Kushiro",
+      "magnitude": "3.4",
+      "maxIntensity": "1",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20270102033317_20270102033036_VXSE5k_1.json"
+    },
     {
       "id": "20270102023914_20270102023625_VXSE5k_1.json",
       "time": "2027-01-02T02:36:00+09:00",
@@ -293,16 +303,6 @@
       "maxIntensity": "3",
       "title": "震源・震度情報",
       "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261228000652_20261228000330_VXSE5k_1.json"
-    },
-    {
-      "id": "20261227222007_20261227221335_VXSE5k_1.json",
-      "time": "2026-12-27T22:13:00+09:00",
-      "region": "熊本県熊本地方",
-      "regionEn": "Kumamoto Region, Kumamoto Prefecture",
-      "magnitude": "1.9",
-      "maxIntensity": "1",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261227222007_20261227221335_VXSE5k_1.json"
     }
   ]
 }
