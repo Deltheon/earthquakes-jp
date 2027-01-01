@@ -1,9 +1,29 @@
 {
-  "lastUpdate": "2026-12-31T21:41:41.583Z",
+  "lastUpdate": "2027-01-01T02:23:34.770Z",
   "source": "JMA list.json",
-  "totalInList": 195,
-  "totalUsable": 162,
+  "totalInList": 197,
+  "totalUsable": 164,
   "events": [
+    {
+      "id": "20270101075446_20270101075224_VXSE5k_1.json",
+      "time": "2027-01-01T07:52:00+09:00",
+      "region": "熊本県天草・芦北地方",
+      "regionEn": "Amakusa and Ashikita Region,  Kumamoto Prefecture",
+      "magnitude": "3.3",
+      "maxIntensity": "2",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20270101075446_20270101075224_VXSE5k_1.json"
+    },
+    {
+      "id": "20270101072134_20270101071908_VXSE5k_1.json",
+      "time": "2027-01-01T07:19:00+09:00",
+      "region": "熊本県天草・芦北地方",
+      "regionEn": "Amakusa and Ashikita Region,  Kumamoto Prefecture",
+      "magnitude": "2.9",
+      "maxIntensity": "2",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20270101072134_20270101071908_VXSE5k_1.json"
+    },
     {
       "id": "20270101031324_20270101031012_VXSE5k_1.json",
       "time": "2027-01-01T03:10:00+09:00",
@@ -283,26 +303,6 @@
       "maxIntensity": "1",
       "title": "震源・震度情報",
       "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261227061114_20261227060906_VXSE5k_1.json"
-    },
-    {
-      "id": "20261226164716_20261226164428_VXSE5k_1.json",
-      "time": "2026-12-26T16:44:00+09:00",
-      "region": "新潟県下越地方",
-      "regionEn": "Kaetsu, Niigata Prefecture",
-      "magnitude": "2.3",
-      "maxIntensity": "1",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261226164716_20261226164428_VXSE5k_1.json"
-    },
-    {
-      "id": "20261226123314_20261226123026_VXSE5k_1.json",
-      "time": "2026-12-26T12:30:00+09:00",
-      "region": "千葉県北東部",
-      "regionEn": "Northeastern Chiba Prefecture",
-      "magnitude": "3.4",
-      "maxIntensity": "2",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261226123314_20261226123026_VXSE5k_1.json"
     }
   ]
 }
