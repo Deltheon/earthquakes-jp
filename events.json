@@ -1,9 +1,19 @@
 {
-  "lastUpdate": "2027-01-01T23:56:26.249Z",
+  "lastUpdate": "2027-01-02T05:00:08.283Z",
   "source": "JMA list.json",
-  "totalInList": 200,
-  "totalUsable": 167,
+  "totalInList": 201,
+  "totalUsable": 168,
   "events": [
+    {
+      "id": "20270102091533_20270102091305_VXSE5k_1.json",
+      "time": "2027-01-02T09:13:00+09:00",
+      "region": "熊本県熊本地方",
+      "regionEn": "Kumamoto Region, Kumamoto Prefecture",
+      "magnitude": "2.7",
+      "maxIntensity": "1",
+      "title": "震源・震度情報",
+      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20270102091533_20270102091305_VXSE5k_1.json"
+    },
     {
       "id": "20270102033317_20270102033036_VXSE5k_1.json",
       "time": "2027-01-02T03:30:00+09:00",
@@ -293,16 +303,6 @@
       "maxIntensity": "1",
       "title": "震源・震度情報",
       "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261228013659_20261228013323_VXSE5k_1.json"
-    },
-    {
-      "id": "20261228000652_20261228000330_VXSE5k_1.json",
-      "time": "2026-12-28T00:03:00+09:00",
-      "region": "茨城県沖",
-      "regionEn": "Off the Coast of Ibaraki Prefecture",
-      "magnitude": "3.8",
-      "maxIntensity": "3",
-      "title": "震源・震度情報",
-      "detailUrl": "https://www.jma.go.jp/bosai/quake/data/20261228000652_20261228000330_VXSE5k_1.json"
     }
   ]
 }
